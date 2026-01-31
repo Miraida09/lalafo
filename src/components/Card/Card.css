@@ -1,0 +1,17 @@
+.card {
+    width: 311px;
+    height: 211px;
+    border: 2px solid #ccc;
+    box-shadow: 1px 5px 11px;
+    
+    
+
+}
+.card img {
+    width: 99%;
+    height: 211px;
+    object-fit: contain;
+}
+.card h2 {
+    margin: auto;
+}

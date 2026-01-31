@@ -1,0 +1,115 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.list {
+  display: flex;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 21px;
+  margin: auto;
+  width: 1311px;
+}
+
+.box {
+  width: 200px;
+  height: 180px;
+  border: 2px solid blue;
+}
+
+.mango {
+  width: 300px;
+  height: 250px;
+  object-fit: cover;
+}
+
+.miraida {
+  width: 100px;
+  height: 30px;
+  border: 2px solid blue;
+  box-shadow: 0 5px 4px blue;
+  border-radius: 10px;
+
+}
+
+.are {
+  width: 200px;
+  height: 30px;
+  border: 2px solid blue;
+  box-shadow: 0 5px 5px rgb(33, 33, 216);
+
+}
+
+.poi {
+  width: 100px;
+  height: 30px;
+  border: 2px solid red;
+  border-radius: 10px;
+  background-color: red;
+  box-shadow: 0 5px 5px red;
+}
+
+.poio {
+  width: 100px;
+  height: 30px;
+  border: 2px solid green;
+  border-radius: 10px;
+  background-color: green;
+  box-shadow: 0 5px 5px green;
+}
+
+.miraida-1 {
+  width: 300px;
+  height: 300px;
+  border: 2px solid red;
+  border-radius: 15px;
+  box-shadow: 0 5px 5px red;
+
+}
+
+.boxo {
+  width: 300px;
+  height: 450px;
+  border: 2px solid green;
+}
